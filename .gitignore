@@ -1,0 +1,11 @@
+# Build output & dependencies
+dist/
+node_modules/
+qa/
+.cache/
+
+# Local OS & editor artifacts
+.DS_Store
+Thumbs.db
+*.log
+*.tmp

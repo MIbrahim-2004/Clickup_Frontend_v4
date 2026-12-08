@@ -1,0 +1,1078 @@
+[
+  {
+    "slug": "art-d2-gallery",
+    "route": "/brain/artifacts/gallery/",
+    "depth": 2,
+    "aliases": [
+      "/brain/artifacts/examples/",
+      "/brain/artifacts/showcase/"
+    ],
+    "layout": "clickup",
+    "keepOwnChrome": false,
+    "title": "Artifacts Gallery | ClickUp Brain²",
+    "description": "Explore 26 live interactive ClickUp Brain Artifacts — apps, dashboards, slide decks, and web pages built from real workspace context.",
+    "wrapperOpen": "<div data-testid=\"default-layout\" data-content-source=\"next-static\" class=\"cu-dark-chrome cu-artifacts-eco-page\">",
+    "wrapperClose": "</div>",
+    "cssFiles": [
+      "a38250de86c615bd.css",
+      "artifacts-ecosystem.css",
+      "cu-pages-8.css"
+    ],
+    "contentFile": "src/pages/artifacts-ssr/art-d2-gallery.html"
+  },
+  {
+    "slug": "art-d2-tools",
+    "route": "/brain/artifacts/tools/",
+    "depth": 2,
+    "aliases": [
+      "/brain/artifacts/apps/"
+    ],
+    "layout": "clickup",
+    "keepOwnChrome": false,
+    "title": "Tools | ClickUp Brain Artifacts",
+    "description": "Interactive calculators, trackers, portals, and operational mini-apps generated from your ClickUp Lists, Docs, and Chats.",
+    "wrapperOpen": "<div data-testid=\"default-layout\" data-content-source=\"next-static\" class=\"cu-dark-chrome cu-artifacts-eco-page\">",
+    "wrapperClose": "</div>",
+    "cssFiles": [
+      "a38250de86c615bd.css",
+      "artifacts-ecosystem.css",
+      "cu-pages-8.css"
+    ],
+    "contentFile": "src/pages/artifacts-ssr/art-d2-tools.html"
+  },
+  {
+    "slug": "art-d2-decks",
+    "route": "/brain/artifacts/decks/",
+    "depth": 2,
+    "aliases": [
+      "/brain/artifacts/slides/"
+    ],
+    "layout": "clickup",
+    "keepOwnChrome": false,
+    "title": "Slide decks | ClickUp Brain Artifacts",
+    "description": "Executive updates, launch keynotes, all-hands presentations, and campaign proposals built straight from live workspace context.",
+    "wrapperOpen": "<div data-testid=\"default-layout\" data-content-source=\"next-static\" class=\"cu-dark-chrome cu-artifacts-eco-page\">",
+    "wrapperClose": "</div>",
+    "cssFiles": [
+      "a38250de86c615bd.css",
+      "artifacts-ecosystem.css",
+      "cu-pages-8.css"
+    ],
+    "contentFile": "src/pages/artifacts-ssr/art-d2-decks.html"
+  },
+  {
+    "slug": "art-d2-dashboards",
+    "route": "/brain/artifacts/dashboards/",
+    "depth": 2,
+    "aliases": [
+      "/brain/artifacts/views/"
+    ],
+    "layout": "clickup",
+    "keepOwnChrome": false,
+    "title": "Dashboards & reports | ClickUp Brain Artifacts",
+    "description": "Live ARR scorecards, pipeline forecasts, launch health checks, and cohort retention analytics wired to real tasks and sheets.",
+    "wrapperOpen": "<div data-testid=\"default-layout\" data-content-source=\"next-static\" class=\"cu-dark-chrome cu-artifacts-eco-page\">",
+    "wrapperClose": "</div>",
+    "cssFiles": [
+      "a38250de86c615bd.css",
+      "artifacts-ecosystem.css",
+      "cu-pages-8.css"
+    ],
+    "contentFile": "src/pages/artifacts-ssr/art-d2-dashboards.html"
+  },
+  {
+    "slug": "art-d2-web",
+    "route": "/brain/artifacts/web/",
+    "depth": 2,
+    "aliases": [
+      "/brain/artifacts/web-pages/"
+    ],
+    "layout": "clickup",
+    "keepOwnChrome": false,
+    "title": "Web pages | ClickUp Brain Artifacts",
+    "description": "Polished campaign landing pages, interactive trip proposals, webinar registration sites, and product homepages ready to share.",
+    "wrapperOpen": "<div data-testid=\"default-layout\" data-content-source=\"next-static\" class=\"cu-dark-chrome cu-artifacts-eco-page\">",
+    "wrapperClose": "</div>",
+    "cssFiles": [
+      "a38250de86c615bd.css",
+      "artifacts-ecosystem.css",
+      "cu-pages-8.css"
+    ],
+    "contentFile": "src/pages/artifacts-ssr/art-d2-web.html"
+  },
+  {
+    "slug": "art-d2-activate",
+    "route": "/brain/artifacts/activate/",
+    "depth": 2,
+    "aliases": [],
+    "layout": "clickup",
+    "keepOwnChrome": false,
+    "title": "Activate ClickUp Brain Artifacts | ClickUp",
+    "description": "Turn on ClickUp Brain Artifacts in your workspace to build personal software, dashboards, slide decks, and web pages from plain English.",
+    "wrapperOpen": "<div data-testid=\"default-layout\" data-content-source=\"next-static\" class=\"cu-dark-chrome cu-artifacts-eco-page\">",
+    "wrapperClose": "</div>",
+    "cssFiles": [
+      "a38250de86c615bd.css",
+      "artifacts-ecosystem.css",
+      "cu-pages-8.css"
+    ],
+    "contentFile": "src/pages/artifacts-ssr/art-d2-activate.html"
+  },
+  {
+    "slug": "art-d3-activate-mobile",
+    "route": "/brain/artifacts/activate/mobile/",
+    "depth": 3,
+    "aliases": [],
+    "layout": "clickup",
+    "keepOwnChrome": false,
+    "title": "ClickUp Brain Artifacts Mobile | ClickUp",
+    "description": "Open ClickUp Brain Artifacts² on desktop or continue exploring live interactive artifacts on mobile.",
+    "wrapperOpen": "<div data-testid=\"default-layout\" data-content-source=\"next-static\" class=\"cu-dark-chrome cu-artifacts-eco-page\">",
+    "wrapperClose": "</div>",
+    "cssFiles": [
+      "a38250de86c615bd.css",
+      "art-activate-mobile-inline.css",
+      "art-mob-d6df606cf0fc6845.css",
+      "art-mob-9ff0f979e8f40165.css",
+      "artifacts-ecosystem.css",
+      "cu-pages-8.css"
+    ],
+    "contentFile": "src/pages/artifacts-ssr/art-d3-activate-mobile.html"
+  },
+  {
+    "slug": "art-d3-halyard-executive-overview",
+    "route": "/brain/artifacts/dashboards/halyard-executive-overview/",
+    "depth": 3,
+    "aliases": [],
+    "layout": "clickup",
+    "keepOwnChrome": false,
+    "title": "Executive revenue dashboard — ClickUp Brain Artifact",
+    "description": "Where ARR lands against plan, and why churn is the gap",
+    "wrapperOpen": "<div data-testid=\"default-layout\" data-content-source=\"next-static\" class=\"cu-dark-chrome cu-artifacts-eco-page\">",
+    "wrapperClose": "</div>",
+    "cssFiles": [
+      "a38250de86c615bd.css",
+      "artifacts-ecosystem.css",
+      "cu-pages-8.css"
+    ],
+    "contentFile": "src/pages/artifacts-ssr/art-d3-halyard-executive-overview.html"
+  },
+  {
+    "slug": "art-d4-halyard-executive-overview-remix",
+    "route": "/brain/artifacts/dashboards/halyard-executive-overview/remix/",
+    "depth": 4,
+    "aliases": [],
+    "layout": "clickup",
+    "keepOwnChrome": false,
+    "title": "Remix Executive revenue dashboard | ClickUp Brain Artifacts Studio",
+    "description": "Customize and remix Executive revenue dashboard with your own ClickUp Lists, Docs, Sheets, and Brain² prompt.",
+    "wrapperOpen": "<div data-testid=\"default-layout\" data-content-source=\"next-static\" class=\"cu-dark-chrome cu-artifacts-eco-page\">",
+    "wrapperClose": "</div>",
+    "cssFiles": [
+      "a38250de86c615bd.css",
+      "artifacts-ecosystem.css",
+      "cu-pages-8.css"
+    ],
+    "contentFile": "src/pages/artifacts-ssr/art-d4-halyard-executive-overview-remix.html"
+  },
+  {
+    "slug": "art-d3-project-vitals",
+    "route": "/brain/artifacts/dashboards/project-vitals/",
+    "depth": 3,
+    "aliases": [],
+    "layout": "clickup",
+    "keepOwnChrome": false,
+    "title": "Launch health check — ClickUp Brain Artifact",
+    "description": "How late the launch is running, and the three things to fix",
+    "wrapperOpen": "<div data-testid=\"default-layout\" data-content-source=\"next-static\" class=\"cu-dark-chrome cu-artifacts-eco-page\">",
+    "wrapperClose": "</div>",
+    "cssFiles": [
+      "a38250de86c615bd.css",
+      "artifacts-ecosystem.css",
+      "cu-pages-8.css"
+    ],
+    "contentFile": "src/pages/artifacts-ssr/art-d3-project-vitals.html"
+  },
+  {
+    "slug": "art-d4-project-vitals-remix",
+    "route": "/brain/artifacts/dashboards/project-vitals/remix/",
+    "depth": 4,
+    "aliases": [],
+    "layout": "clickup",
+    "keepOwnChrome": false,
+    "title": "Remix Launch health check | ClickUp Brain Artifacts Studio",
+    "description": "Customize and remix Launch health check with your own ClickUp Lists, Docs, Sheets, and Brain² prompt.",
+    "wrapperOpen": "<div data-testid=\"default-layout\" data-content-source=\"next-static\" class=\"cu-dark-chrome cu-artifacts-eco-page\">",
+    "wrapperClose": "</div>",
+    "cssFiles": [
+      "a38250de86c615bd.css",
+      "artifacts-ecosystem.css",
+      "cu-pages-8.css"
+    ],
+    "contentFile": "src/pages/artifacts-ssr/art-d4-project-vitals-remix.html"
+  },
+  {
+    "slug": "art-d3-q3-revenue-pipeline",
+    "route": "/brain/artifacts/dashboards/q3-revenue-pipeline/",
+    "depth": 3,
+    "aliases": [],
+    "layout": "clickup",
+    "keepOwnChrome": false,
+    "title": "Sales pipeline and forecast — ClickUp Brain Artifact",
+    "description": "Pipeline by stage with a weighted forecast for the quarter",
+    "wrapperOpen": "<div data-testid=\"default-layout\" data-content-source=\"next-static\" class=\"cu-dark-chrome cu-artifacts-eco-page\">",
+    "wrapperClose": "</div>",
+    "cssFiles": [
+      "a38250de86c615bd.css",
+      "artifacts-ecosystem.css",
+      "cu-pages-8.css"
+    ],
+    "contentFile": "src/pages/artifacts-ssr/art-d3-q3-revenue-pipeline.html"
+  },
+  {
+    "slug": "art-d4-q3-revenue-pipeline-remix",
+    "route": "/brain/artifacts/dashboards/q3-revenue-pipeline/remix/",
+    "depth": 4,
+    "aliases": [],
+    "layout": "clickup",
+    "keepOwnChrome": false,
+    "title": "Remix Sales pipeline and forecast | ClickUp Brain Artifacts Studio",
+    "description": "Customize and remix Sales pipeline and forecast with your own ClickUp Lists, Docs, Sheets, and Brain² prompt.",
+    "wrapperOpen": "<div data-testid=\"default-layout\" data-content-source=\"next-static\" class=\"cu-dark-chrome cu-artifacts-eco-page\">",
+    "wrapperClose": "</div>",
+    "cssFiles": [
+      "a38250de86c615bd.css",
+      "artifacts-ecosystem.css",
+      "cu-pages-8.css"
+    ],
+    "contentFile": "src/pages/artifacts-ssr/art-d4-q3-revenue-pipeline-remix.html"
+  },
+  {
+    "slug": "art-d3-fieldstone-leadership-update",
+    "route": "/brain/artifacts/decks/fieldstone-leadership-update/",
+    "depth": 3,
+    "aliases": [],
+    "layout": "clickup",
+    "keepOwnChrome": false,
+    "title": "Leadership update — ClickUp Brain Artifact",
+    "description": "Q3 revenue, retention, and the 2027 outlook for leadership",
+    "wrapperOpen": "<div data-testid=\"default-layout\" data-content-source=\"next-static\" class=\"cu-dark-chrome cu-artifacts-eco-page\">",
+    "wrapperClose": "</div>",
+    "cssFiles": [
+      "a38250de86c615bd.css",
+      "artifacts-ecosystem.css",
+      "cu-pages-8.css"
+    ],
+    "contentFile": "src/pages/artifacts-ssr/art-d3-fieldstone-leadership-update.html"
+  },
+  {
+    "slug": "art-d4-fieldstone-leadership-update-remix",
+    "route": "/brain/artifacts/decks/fieldstone-leadership-update/remix/",
+    "depth": 4,
+    "aliases": [],
+    "layout": "clickup",
+    "keepOwnChrome": false,
+    "title": "Remix Leadership update | ClickUp Brain Artifacts Studio",
+    "description": "Customize and remix Leadership update with your own ClickUp Lists, Docs, Sheets, and Brain² prompt.",
+    "wrapperOpen": "<div data-testid=\"default-layout\" data-content-source=\"next-static\" class=\"cu-dark-chrome cu-artifacts-eco-page\">",
+    "wrapperClose": "</div>",
+    "cssFiles": [
+      "a38250de86c615bd.css",
+      "artifacts-ecosystem.css",
+      "cu-pages-8.css"
+    ],
+    "contentFile": "src/pages/artifacts-ssr/art-d4-fieldstone-leadership-update-remix.html"
+  },
+  {
+    "slug": "art-d3-everwear-campaign-proposal",
+    "route": "/brain/artifacts/decks/everwear-campaign-proposal/",
+    "depth": 3,
+    "aliases": [],
+    "layout": "clickup",
+    "keepOwnChrome": false,
+    "title": "Campaign proposal — ClickUp Brain Artifact",
+    "description": "A launch plan with budget, timeline, and approvals, from one call",
+    "wrapperOpen": "<div data-testid=\"default-layout\" data-content-source=\"next-static\" class=\"cu-dark-chrome cu-artifacts-eco-page\">",
+    "wrapperClose": "</div>",
+    "cssFiles": [
+      "a38250de86c615bd.css",
+      "artifacts-ecosystem.css",
+      "cu-pages-8.css"
+    ],
+    "contentFile": "src/pages/artifacts-ssr/art-d3-everwear-campaign-proposal.html"
+  },
+  {
+    "slug": "art-d4-everwear-campaign-proposal-remix",
+    "route": "/brain/artifacts/decks/everwear-campaign-proposal/remix/",
+    "depth": 4,
+    "aliases": [],
+    "layout": "clickup",
+    "keepOwnChrome": false,
+    "title": "Remix Campaign proposal | ClickUp Brain Artifacts Studio",
+    "description": "Customize and remix Campaign proposal with your own ClickUp Lists, Docs, Sheets, and Brain² prompt.",
+    "wrapperOpen": "<div data-testid=\"default-layout\" data-content-source=\"next-static\" class=\"cu-dark-chrome cu-artifacts-eco-page\">",
+    "wrapperClose": "</div>",
+    "cssFiles": [
+      "a38250de86c615bd.css",
+      "artifacts-ecosystem.css",
+      "cu-pages-8.css"
+    ],
+    "contentFile": "src/pages/artifacts-ssr/art-d4-everwear-campaign-proposal-remix.html"
+  },
+  {
+    "slug": "art-d3-growth-weekly",
+    "route": "/brain/artifacts/decks/growth-weekly/",
+    "depth": 3,
+    "aliases": [],
+    "layout": "clickup",
+    "keepOwnChrome": false,
+    "title": "Weekly team update — ClickUp Brain Artifact",
+    "description": "Ten slides on what shipped, built from 47 closed tasks",
+    "wrapperOpen": "<div data-testid=\"default-layout\" data-content-source=\"next-static\" class=\"cu-dark-chrome cu-artifacts-eco-page\">",
+    "wrapperClose": "</div>",
+    "cssFiles": [
+      "a38250de86c615bd.css",
+      "artifacts-ecosystem.css",
+      "cu-pages-8.css"
+    ],
+    "contentFile": "src/pages/artifacts-ssr/art-d3-growth-weekly.html"
+  },
+  {
+    "slug": "art-d4-growth-weekly-remix",
+    "route": "/brain/artifacts/decks/growth-weekly/remix/",
+    "depth": 4,
+    "aliases": [],
+    "layout": "clickup",
+    "keepOwnChrome": false,
+    "title": "Remix Weekly team update | ClickUp Brain Artifacts Studio",
+    "description": "Customize and remix Weekly team update with your own ClickUp Lists, Docs, Sheets, and Brain² prompt.",
+    "wrapperOpen": "<div data-testid=\"default-layout\" data-content-source=\"next-static\" class=\"cu-dark-chrome cu-artifacts-eco-page\">",
+    "wrapperClose": "</div>",
+    "cssFiles": [
+      "a38250de86c615bd.css",
+      "artifacts-ecosystem.css",
+      "cu-pages-8.css"
+    ],
+    "contentFile": "src/pages/artifacts-ssr/art-d4-growth-weekly-remix.html"
+  },
+  {
+    "slug": "art-d3-trip-proposal",
+    "route": "/brain/artifacts/web/trip-proposal/",
+    "depth": 3,
+    "aliases": [],
+    "layout": "clickup",
+    "keepOwnChrome": false,
+    "title": "Trip proposal — ClickUp Brain Artifact",
+    "description": "A luxury trip proposal with every day priced and a shared ledger",
+    "wrapperOpen": "<div data-testid=\"default-layout\" data-content-source=\"next-static\" class=\"cu-dark-chrome cu-artifacts-eco-page\">",
+    "wrapperClose": "</div>",
+    "cssFiles": [
+      "a38250de86c615bd.css",
+      "artifacts-ecosystem.css",
+      "cu-pages-8.css"
+    ],
+    "contentFile": "src/pages/artifacts-ssr/art-d3-trip-proposal.html"
+  },
+  {
+    "slug": "art-d4-trip-proposal-remix",
+    "route": "/brain/artifacts/web/trip-proposal/remix/",
+    "depth": 4,
+    "aliases": [],
+    "layout": "clickup",
+    "keepOwnChrome": false,
+    "title": "Remix Trip proposal | ClickUp Brain Artifacts Studio",
+    "description": "Customize and remix Trip proposal with your own ClickUp Lists, Docs, Sheets, and Brain² prompt.",
+    "wrapperOpen": "<div data-testid=\"default-layout\" data-content-source=\"next-static\" class=\"cu-dark-chrome cu-artifacts-eco-page\">",
+    "wrapperClose": "</div>",
+    "cssFiles": [
+      "a38250de86c615bd.css",
+      "artifacts-ecosystem.css",
+      "cu-pages-8.css"
+    ],
+    "contentFile": "src/pages/artifacts-ssr/art-d4-trip-proposal-remix.html"
+  },
+  {
+    "slug": "art-d3-tuppence-app-homepage",
+    "route": "/brain/artifacts/web/tuppence-app-homepage/",
+    "depth": 3,
+    "aliases": [],
+    "layout": "clickup",
+    "keepOwnChrome": false,
+    "title": "App homepage — ClickUp Brain Artifact",
+    "description": "A homepage that shows the app at work, from the product brief",
+    "wrapperOpen": "<div data-testid=\"default-layout\" data-content-source=\"next-static\" class=\"cu-dark-chrome cu-artifacts-eco-page\">",
+    "wrapperClose": "</div>",
+    "cssFiles": [
+      "a38250de86c615bd.css",
+      "artifacts-ecosystem.css",
+      "cu-pages-8.css"
+    ],
+    "contentFile": "src/pages/artifacts-ssr/art-d3-tuppence-app-homepage.html"
+  },
+  {
+    "slug": "art-d4-tuppence-app-homepage-remix",
+    "route": "/brain/artifacts/web/tuppence-app-homepage/remix/",
+    "depth": 4,
+    "aliases": [],
+    "layout": "clickup",
+    "keepOwnChrome": false,
+    "title": "Remix App homepage | ClickUp Brain Artifacts Studio",
+    "description": "Customize and remix App homepage with your own ClickUp Lists, Docs, Sheets, and Brain² prompt.",
+    "wrapperOpen": "<div data-testid=\"default-layout\" data-content-source=\"next-static\" class=\"cu-dark-chrome cu-artifacts-eco-page\">",
+    "wrapperClose": "</div>",
+    "cssFiles": [
+      "a38250de86c615bd.css",
+      "artifacts-ecosystem.css",
+      "cu-pages-8.css"
+    ],
+    "contentFile": "src/pages/artifacts-ssr/art-d4-tuppence-app-homepage-remix.html"
+  },
+  {
+    "slug": "art-d3-agency-landing-page",
+    "route": "/brain/artifacts/web/agency-landing-page/",
+    "depth": 3,
+    "aliases": [],
+    "layout": "clickup",
+    "keepOwnChrome": false,
+    "title": "Marketing landing page — ClickUp Brain Artifact",
+    "description": "A page for agencies that walks from first brief to renewal",
+    "wrapperOpen": "<div data-testid=\"default-layout\" data-content-source=\"next-static\" class=\"cu-dark-chrome cu-artifacts-eco-page\">",
+    "wrapperClose": "</div>",
+    "cssFiles": [
+      "a38250de86c615bd.css",
+      "artifacts-ecosystem.css",
+      "cu-pages-8.css"
+    ],
+    "contentFile": "src/pages/artifacts-ssr/art-d3-agency-landing-page.html"
+  },
+  {
+    "slug": "art-d4-agency-landing-page-remix",
+    "route": "/brain/artifacts/web/agency-landing-page/remix/",
+    "depth": 4,
+    "aliases": [],
+    "layout": "clickup",
+    "keepOwnChrome": false,
+    "title": "Remix Marketing landing page | ClickUp Brain Artifacts Studio",
+    "description": "Customize and remix Marketing landing page with your own ClickUp Lists, Docs, Sheets, and Brain² prompt.",
+    "wrapperOpen": "<div data-testid=\"default-layout\" data-content-source=\"next-static\" class=\"cu-dark-chrome cu-artifacts-eco-page\">",
+    "wrapperClose": "</div>",
+    "cssFiles": [
+      "a38250de86c615bd.css",
+      "artifacts-ecosystem.css",
+      "cu-pages-8.css"
+    ],
+    "contentFile": "src/pages/artifacts-ssr/art-d4-agency-landing-page-remix.html"
+  },
+  {
+    "slug": "art-d3-fernhollow-landing-page",
+    "route": "/brain/artifacts/web/fernhollow-landing-page/",
+    "depth": 3,
+    "aliases": [],
+    "layout": "clickup",
+    "keepOwnChrome": false,
+    "title": "Campaign landing page — ClickUp Brain Artifact",
+    "description": "One brief, two audiences: an A/B landing page for a cider club",
+    "wrapperOpen": "<div data-testid=\"default-layout\" data-content-source=\"next-static\" class=\"cu-dark-chrome cu-artifacts-eco-page\">",
+    "wrapperClose": "</div>",
+    "cssFiles": [
+      "a38250de86c615bd.css",
+      "artifacts-ecosystem.css",
+      "cu-pages-8.css"
+    ],
+    "contentFile": "src/pages/artifacts-ssr/art-d3-fernhollow-landing-page.html"
+  },
+  {
+    "slug": "art-d4-fernhollow-landing-page-remix",
+    "route": "/brain/artifacts/web/fernhollow-landing-page/remix/",
+    "depth": 4,
+    "aliases": [],
+    "layout": "clickup",
+    "keepOwnChrome": false,
+    "title": "Remix Campaign landing page | ClickUp Brain Artifacts Studio",
+    "description": "Customize and remix Campaign landing page with your own ClickUp Lists, Docs, Sheets, and Brain² prompt.",
+    "wrapperOpen": "<div data-testid=\"default-layout\" data-content-source=\"next-static\" class=\"cu-dark-chrome cu-artifacts-eco-page\">",
+    "wrapperClose": "</div>",
+    "cssFiles": [
+      "a38250de86c615bd.css",
+      "artifacts-ecosystem.css",
+      "cu-pages-8.css"
+    ],
+    "contentFile": "src/pages/artifacts-ssr/art-d4-fernhollow-landing-page-remix.html"
+  },
+  {
+    "slug": "art-d3-team-capacity-planning",
+    "route": "/brain/artifacts/tools/team-capacity-planning/",
+    "depth": 3,
+    "aliases": [],
+    "layout": "clickup",
+    "keepOwnChrome": false,
+    "title": "Team capacity planner — ClickUp Brain Artifact",
+    "description": "Who is over capacity this week, and the moves that fix it",
+    "wrapperOpen": "<div data-testid=\"default-layout\" data-content-source=\"next-static\" class=\"cu-dark-chrome cu-artifacts-eco-page\">",
+    "wrapperClose": "</div>",
+    "cssFiles": [
+      "a38250de86c615bd.css",
+      "artifacts-ecosystem.css",
+      "cu-pages-8.css"
+    ],
+    "contentFile": "src/pages/artifacts-ssr/art-d3-team-capacity-planning.html"
+  },
+  {
+    "slug": "art-d4-team-capacity-planning-remix",
+    "route": "/brain/artifacts/tools/team-capacity-planning/remix/",
+    "depth": 4,
+    "aliases": [],
+    "layout": "clickup",
+    "keepOwnChrome": false,
+    "title": "Remix Team capacity planner | ClickUp Brain Artifacts Studio",
+    "description": "Customize and remix Team capacity planner with your own ClickUp Lists, Docs, Sheets, and Brain² prompt.",
+    "wrapperOpen": "<div data-testid=\"default-layout\" data-content-source=\"next-static\" class=\"cu-dark-chrome cu-artifacts-eco-page\">",
+    "wrapperClose": "</div>",
+    "cssFiles": [
+      "a38250de86c615bd.css",
+      "artifacts-ecosystem.css",
+      "cu-pages-8.css"
+    ],
+    "contentFile": "src/pages/artifacts-ssr/art-d4-team-capacity-planning-remix.html"
+  },
+  {
+    "slug": "art-d3-scope-creep-calculator",
+    "route": "/brain/artifacts/tools/scope-creep-calculator/",
+    "depth": 3,
+    "aliases": [],
+    "layout": "clickup",
+    "keepOwnChrome": false,
+    "title": "Scope creep calculator — ClickUp Brain Artifact",
+    "description": "The real cost of every quick add, in days and dollars",
+    "wrapperOpen": "<div data-testid=\"default-layout\" data-content-source=\"next-static\" class=\"cu-dark-chrome cu-artifacts-eco-page\">",
+    "wrapperClose": "</div>",
+    "cssFiles": [
+      "a38250de86c615bd.css",
+      "artifacts-ecosystem.css",
+      "cu-pages-8.css"
+    ],
+    "contentFile": "src/pages/artifacts-ssr/art-d3-scope-creep-calculator.html"
+  },
+  {
+    "slug": "art-d4-scope-creep-calculator-remix",
+    "route": "/brain/artifacts/tools/scope-creep-calculator/remix/",
+    "depth": 4,
+    "aliases": [],
+    "layout": "clickup",
+    "keepOwnChrome": false,
+    "title": "Remix Scope creep calculator | ClickUp Brain Artifacts Studio",
+    "description": "Customize and remix Scope creep calculator with your own ClickUp Lists, Docs, Sheets, and Brain² prompt.",
+    "wrapperOpen": "<div data-testid=\"default-layout\" data-content-source=\"next-static\" class=\"cu-dark-chrome cu-artifacts-eco-page\">",
+    "wrapperClose": "</div>",
+    "cssFiles": [
+      "a38250de86c615bd.css",
+      "artifacts-ecosystem.css",
+      "cu-pages-8.css"
+    ],
+    "contentFile": "src/pages/artifacts-ssr/art-d4-scope-creep-calculator-remix.html"
+  },
+  {
+    "slug": "art-d3-client-portal",
+    "route": "/brain/artifacts/tools/client-portal/",
+    "depth": 3,
+    "aliases": [],
+    "layout": "clickup",
+    "keepOwnChrome": false,
+    "title": "Client portal — ClickUp Brain Artifact",
+    "description": "Approvals, deliverables and milestones for a client, in one place",
+    "wrapperOpen": "<div data-testid=\"default-layout\" data-content-source=\"next-static\" class=\"cu-dark-chrome cu-artifacts-eco-page\">",
+    "wrapperClose": "</div>",
+    "cssFiles": [
+      "a38250de86c615bd.css",
+      "artifacts-ecosystem.css",
+      "cu-pages-8.css"
+    ],
+    "contentFile": "src/pages/artifacts-ssr/art-d3-client-portal.html"
+  },
+  {
+    "slug": "art-d4-client-portal-remix",
+    "route": "/brain/artifacts/tools/client-portal/remix/",
+    "depth": 4,
+    "aliases": [],
+    "layout": "clickup",
+    "keepOwnChrome": false,
+    "title": "Remix Client portal | ClickUp Brain Artifacts Studio",
+    "description": "Customize and remix Client portal with your own ClickUp Lists, Docs, Sheets, and Brain² prompt.",
+    "wrapperOpen": "<div data-testid=\"default-layout\" data-content-source=\"next-static\" class=\"cu-dark-chrome cu-artifacts-eco-page\">",
+    "wrapperClose": "</div>",
+    "cssFiles": [
+      "a38250de86c615bd.css",
+      "artifacts-ecosystem.css",
+      "cu-pages-8.css"
+    ],
+    "contentFile": "src/pages/artifacts-ssr/art-d4-client-portal-remix.html"
+  },
+  {
+    "slug": "art-d3-billable-hours-tracker",
+    "route": "/brain/artifacts/tools/billable-hours-tracker/",
+    "depth": 3,
+    "aliases": [],
+    "layout": "clickup",
+    "keepOwnChrome": false,
+    "title": "Billable hours tracker — ClickUp Brain Artifact",
+    "description": "Who is on pace for the 75% billable goal, month by month",
+    "wrapperOpen": "<div data-testid=\"default-layout\" data-content-source=\"next-static\" class=\"cu-dark-chrome cu-artifacts-eco-page\">",
+    "wrapperClose": "</div>",
+    "cssFiles": [
+      "a38250de86c615bd.css",
+      "artifacts-ecosystem.css",
+      "cu-pages-8.css"
+    ],
+    "contentFile": "src/pages/artifacts-ssr/art-d3-billable-hours-tracker.html"
+  },
+  {
+    "slug": "art-d4-billable-hours-tracker-remix",
+    "route": "/brain/artifacts/tools/billable-hours-tracker/remix/",
+    "depth": 4,
+    "aliases": [],
+    "layout": "clickup",
+    "keepOwnChrome": false,
+    "title": "Remix Billable hours tracker | ClickUp Brain Artifacts Studio",
+    "description": "Customize and remix Billable hours tracker with your own ClickUp Lists, Docs, Sheets, and Brain² prompt.",
+    "wrapperOpen": "<div data-testid=\"default-layout\" data-content-source=\"next-static\" class=\"cu-dark-chrome cu-artifacts-eco-page\">",
+    "wrapperClose": "</div>",
+    "cssFiles": [
+      "a38250de86c615bd.css",
+      "artifacts-ecosystem.css",
+      "cu-pages-8.css"
+    ],
+    "contentFile": "src/pages/artifacts-ssr/art-d4-billable-hours-tracker-remix.html"
+  },
+  {
+    "slug": "art-d3-content-engine",
+    "route": "/brain/artifacts/tools/content-engine/",
+    "depth": 3,
+    "aliases": [],
+    "layout": "clickup",
+    "keepOwnChrome": false,
+    "title": "Content planning calendar — ClickUp Brain Artifact",
+    "description": "A week of posts drafted from the team's saved ideas",
+    "wrapperOpen": "<div data-testid=\"default-layout\" data-content-source=\"next-static\" class=\"cu-dark-chrome cu-artifacts-eco-page\">",
+    "wrapperClose": "</div>",
+    "cssFiles": [
+      "a38250de86c615bd.css",
+      "artifacts-ecosystem.css",
+      "cu-pages-8.css"
+    ],
+    "contentFile": "src/pages/artifacts-ssr/art-d3-content-engine.html"
+  },
+  {
+    "slug": "art-d4-content-engine-remix",
+    "route": "/brain/artifacts/tools/content-engine/remix/",
+    "depth": 4,
+    "aliases": [],
+    "layout": "clickup",
+    "keepOwnChrome": false,
+    "title": "Remix Content planning calendar | ClickUp Brain Artifacts Studio",
+    "description": "Customize and remix Content planning calendar with your own ClickUp Lists, Docs, Sheets, and Brain² prompt.",
+    "wrapperOpen": "<div data-testid=\"default-layout\" data-content-source=\"next-static\" class=\"cu-dark-chrome cu-artifacts-eco-page\">",
+    "wrapperClose": "</div>",
+    "cssFiles": [
+      "a38250de86c615bd.css",
+      "artifacts-ecosystem.css",
+      "cu-pages-8.css"
+    ],
+    "contentFile": "src/pages/artifacts-ssr/art-d4-content-engine-remix.html"
+  },
+  {
+    "slug": "art-d3-budget-approval",
+    "route": "/brain/artifacts/tools/budget-approval/",
+    "depth": 3,
+    "aliases": [],
+    "layout": "clickup",
+    "keepOwnChrome": false,
+    "title": "Budget approval — ClickUp Brain Artifact",
+    "description": "A $32K roadshow request, priced line by line, ready to approve",
+    "wrapperOpen": "<div data-testid=\"default-layout\" data-content-source=\"next-static\" class=\"cu-dark-chrome cu-artifacts-eco-page\">",
+    "wrapperClose": "</div>",
+    "cssFiles": [
+      "a38250de86c615bd.css",
+      "artifacts-ecosystem.css",
+      "cu-pages-8.css"
+    ],
+    "contentFile": "src/pages/artifacts-ssr/art-d3-budget-approval.html"
+  },
+  {
+    "slug": "art-d4-budget-approval-remix",
+    "route": "/brain/artifacts/tools/budget-approval/remix/",
+    "depth": 4,
+    "aliases": [],
+    "layout": "clickup",
+    "keepOwnChrome": false,
+    "title": "Remix Budget approval | ClickUp Brain Artifacts Studio",
+    "description": "Customize and remix Budget approval with your own ClickUp Lists, Docs, Sheets, and Brain² prompt.",
+    "wrapperOpen": "<div data-testid=\"default-layout\" data-content-source=\"next-static\" class=\"cu-dark-chrome cu-artifacts-eco-page\">",
+    "wrapperClose": "</div>",
+    "cssFiles": [
+      "a38250de86c615bd.css",
+      "artifacts-ecosystem.css",
+      "cu-pages-8.css"
+    ],
+    "contentFile": "src/pages/artifacts-ssr/art-d4-budget-approval-remix.html"
+  },
+  {
+    "slug": "art-d3-research-engine",
+    "route": "/brain/artifacts/tools/research-engine/",
+    "depth": 3,
+    "aliases": [],
+    "layout": "clickup",
+    "keepOwnChrome": false,
+    "title": "Customer feedback finder — ClickUp Brain Artifact",
+    "description": "Answers about your customers, with every source cited",
+    "wrapperOpen": "<div data-testid=\"default-layout\" data-content-source=\"next-static\" class=\"cu-dark-chrome cu-artifacts-eco-page\">",
+    "wrapperClose": "</div>",
+    "cssFiles": [
+      "a38250de86c615bd.css",
+      "artifacts-ecosystem.css",
+      "cu-pages-8.css"
+    ],
+    "contentFile": "src/pages/artifacts-ssr/art-d3-research-engine.html"
+  },
+  {
+    "slug": "art-d4-research-engine-remix",
+    "route": "/brain/artifacts/tools/research-engine/remix/",
+    "depth": 4,
+    "aliases": [],
+    "layout": "clickup",
+    "keepOwnChrome": false,
+    "title": "Remix Customer feedback finder | ClickUp Brain Artifacts Studio",
+    "description": "Customize and remix Customer feedback finder with your own ClickUp Lists, Docs, Sheets, and Brain² prompt.",
+    "wrapperOpen": "<div data-testid=\"default-layout\" data-content-source=\"next-static\" class=\"cu-dark-chrome cu-artifacts-eco-page\">",
+    "wrapperClose": "</div>",
+    "cssFiles": [
+      "a38250de86c615bd.css",
+      "artifacts-ecosystem.css",
+      "cu-pages-8.css"
+    ],
+    "contentFile": "src/pages/artifacts-ssr/art-d4-research-engine-remix.html"
+  },
+  {
+    "slug": "art-d3-everwood-executive-overview",
+    "route": "/brain/artifacts/dashboards/everwood-executive-overview/",
+    "depth": 3,
+    "aliases": [],
+    "layout": "clickup",
+    "keepOwnChrome": false,
+    "title": "Executive overview — ClickUp Brain Artifact",
+    "description": "Where Q4 ARR lands against plan, and the bets holding it up",
+    "wrapperOpen": "<div data-testid=\"default-layout\" data-content-source=\"next-static\" class=\"cu-dark-chrome cu-artifacts-eco-page\">",
+    "wrapperClose": "</div>",
+    "cssFiles": [
+      "a38250de86c615bd.css",
+      "artifacts-ecosystem.css",
+      "cu-pages-8.css"
+    ],
+    "contentFile": "src/pages/artifacts-ssr/art-d3-everwood-executive-overview.html"
+  },
+  {
+    "slug": "art-d4-everwood-executive-overview-remix",
+    "route": "/brain/artifacts/dashboards/everwood-executive-overview/remix/",
+    "depth": 4,
+    "aliases": [],
+    "layout": "clickup",
+    "keepOwnChrome": false,
+    "title": "Remix Executive overview | ClickUp Brain Artifacts Studio",
+    "description": "Customize and remix Executive overview with your own ClickUp Lists, Docs, Sheets, and Brain² prompt.",
+    "wrapperOpen": "<div data-testid=\"default-layout\" data-content-source=\"next-static\" class=\"cu-dark-chrome cu-artifacts-eco-page\">",
+    "wrapperClose": "</div>",
+    "cssFiles": [
+      "a38250de86c615bd.css",
+      "artifacts-ecosystem.css",
+      "cu-pages-8.css"
+    ],
+    "contentFile": "src/pages/artifacts-ssr/art-d4-everwood-executive-overview-remix.html"
+  },
+  {
+    "slug": "art-d3-artifacts-launch-keynote",
+    "route": "/brain/artifacts/decks/artifacts-launch-keynote/",
+    "depth": 3,
+    "aliases": [],
+    "layout": "clickup",
+    "keepOwnChrome": false,
+    "title": "Launch keynote — ClickUp Brain Artifact",
+    "description": "The Artifacts story, from the keynote notes to Remix",
+    "wrapperOpen": "<div data-testid=\"default-layout\" data-content-source=\"next-static\" class=\"cu-dark-chrome cu-artifacts-eco-page\">",
+    "wrapperClose": "</div>",
+    "cssFiles": [
+      "a38250de86c615bd.css",
+      "artifacts-ecosystem.css",
+      "cu-pages-8.css"
+    ],
+    "contentFile": "src/pages/artifacts-ssr/art-d3-artifacts-launch-keynote.html"
+  },
+  {
+    "slug": "art-d4-artifacts-launch-keynote-remix",
+    "route": "/brain/artifacts/decks/artifacts-launch-keynote/remix/",
+    "depth": 4,
+    "aliases": [],
+    "layout": "clickup",
+    "keepOwnChrome": false,
+    "title": "Remix Launch keynote | ClickUp Brain Artifacts Studio",
+    "description": "Customize and remix Launch keynote with your own ClickUp Lists, Docs, Sheets, and Brain² prompt.",
+    "wrapperOpen": "<div data-testid=\"default-layout\" data-content-source=\"next-static\" class=\"cu-dark-chrome cu-artifacts-eco-page\">",
+    "wrapperClose": "</div>",
+    "cssFiles": [
+      "a38250de86c615bd.css",
+      "artifacts-ecosystem.css",
+      "cu-pages-8.css"
+    ],
+    "contentFile": "src/pages/artifacts-ssr/art-d4-artifacts-launch-keynote-remix.html"
+  },
+  {
+    "slug": "art-d3-campaign-performance",
+    "route": "/brain/artifacts/dashboards/campaign-performance/",
+    "depth": 3,
+    "aliases": [],
+    "layout": "clickup",
+    "keepOwnChrome": false,
+    "title": "Campaign performance — ClickUp Brain Artifact",
+    "description": "Return on ad spend by channel, and where the next budget goes",
+    "wrapperOpen": "<div data-testid=\"default-layout\" data-content-source=\"next-static\" class=\"cu-dark-chrome cu-artifacts-eco-page\">",
+    "wrapperClose": "</div>",
+    "cssFiles": [
+      "a38250de86c615bd.css",
+      "artifacts-ecosystem.css",
+      "cu-pages-8.css"
+    ],
+    "contentFile": "src/pages/artifacts-ssr/art-d3-campaign-performance.html"
+  },
+  {
+    "slug": "art-d4-campaign-performance-remix",
+    "route": "/brain/artifacts/dashboards/campaign-performance/remix/",
+    "depth": 4,
+    "aliases": [],
+    "layout": "clickup",
+    "keepOwnChrome": false,
+    "title": "Remix Campaign performance | ClickUp Brain Artifacts Studio",
+    "description": "Customize and remix Campaign performance with your own ClickUp Lists, Docs, Sheets, and Brain² prompt.",
+    "wrapperOpen": "<div data-testid=\"default-layout\" data-content-source=\"next-static\" class=\"cu-dark-chrome cu-artifacts-eco-page\">",
+    "wrapperClose": "</div>",
+    "cssFiles": [
+      "a38250de86c615bd.css",
+      "artifacts-ecosystem.css",
+      "cu-pages-8.css"
+    ],
+    "contentFile": "src/pages/artifacts-ssr/art-d4-campaign-performance-remix.html"
+  },
+  {
+    "slug": "art-d3-pulse-survey-results",
+    "route": "/brain/artifacts/dashboards/pulse-survey-results/",
+    "depth": 3,
+    "aliases": [],
+    "layout": "clickup",
+    "keepOwnChrome": false,
+    "title": "Pulse survey results — ClickUp Brain Artifact",
+    "description": "A one-minute team pulse that ends on the whole team's results",
+    "wrapperOpen": "<div data-testid=\"default-layout\" data-content-source=\"next-static\" class=\"cu-dark-chrome cu-artifacts-eco-page\">",
+    "wrapperClose": "</div>",
+    "cssFiles": [
+      "a38250de86c615bd.css",
+      "artifacts-ecosystem.css",
+      "cu-pages-8.css"
+    ],
+    "contentFile": "src/pages/artifacts-ssr/art-d3-pulse-survey-results.html"
+  },
+  {
+    "slug": "art-d4-pulse-survey-results-remix",
+    "route": "/brain/artifacts/dashboards/pulse-survey-results/remix/",
+    "depth": 4,
+    "aliases": [],
+    "layout": "clickup",
+    "keepOwnChrome": false,
+    "title": "Remix Pulse survey results | ClickUp Brain Artifacts Studio",
+    "description": "Customize and remix Pulse survey results with your own ClickUp Lists, Docs, Sheets, and Brain² prompt.",
+    "wrapperOpen": "<div data-testid=\"default-layout\" data-content-source=\"next-static\" class=\"cu-dark-chrome cu-artifacts-eco-page\">",
+    "wrapperClose": "</div>",
+    "cssFiles": [
+      "a38250de86c615bd.css",
+      "artifacts-ecosystem.css",
+      "cu-pages-8.css"
+    ],
+    "contentFile": "src/pages/artifacts-ssr/art-d4-pulse-survey-results-remix.html"
+  },
+  {
+    "slug": "art-d3-cohort-retention-chart",
+    "route": "/brain/artifacts/dashboards/cohort-retention-chart/",
+    "depth": 3,
+    "aliases": [],
+    "layout": "clickup",
+    "keepOwnChrome": false,
+    "title": "Cohort retention chart — ClickUp Brain Artifact",
+    "description": "How the new onboarding lifted month-three retention to 41%",
+    "wrapperOpen": "<div data-testid=\"default-layout\" data-content-source=\"next-static\" class=\"cu-dark-chrome cu-artifacts-eco-page\">",
+    "wrapperClose": "</div>",
+    "cssFiles": [
+      "a38250de86c615bd.css",
+      "artifacts-ecosystem.css",
+      "cu-pages-8.css"
+    ],
+    "contentFile": "src/pages/artifacts-ssr/art-d3-cohort-retention-chart.html"
+  },
+  {
+    "slug": "art-d4-cohort-retention-chart-remix",
+    "route": "/brain/artifacts/dashboards/cohort-retention-chart/remix/",
+    "depth": 4,
+    "aliases": [],
+    "layout": "clickup",
+    "keepOwnChrome": false,
+    "title": "Remix Cohort retention chart | ClickUp Brain Artifacts Studio",
+    "description": "Customize and remix Cohort retention chart with your own ClickUp Lists, Docs, Sheets, and Brain² prompt.",
+    "wrapperOpen": "<div data-testid=\"default-layout\" data-content-source=\"next-static\" class=\"cu-dark-chrome cu-artifacts-eco-page\">",
+    "wrapperClose": "</div>",
+    "cssFiles": [
+      "a38250de86c615bd.css",
+      "artifacts-ecosystem.css",
+      "cu-pages-8.css"
+    ],
+    "contentFile": "src/pages/artifacts-ssr/art-d4-cohort-retention-chart-remix.html"
+  },
+  {
+    "slug": "art-d3-year-in-review",
+    "route": "/brain/artifacts/decks/year-in-review/",
+    "depth": 3,
+    "aliases": [],
+    "layout": "clickup",
+    "keepOwnChrome": false,
+    "title": "Year in review — ClickUp Brain Artifact",
+    "description": "The team's 2026 in ten story-style slides, from releases to coffee",
+    "wrapperOpen": "<div data-testid=\"default-layout\" data-content-source=\"next-static\" class=\"cu-dark-chrome cu-artifacts-eco-page\">",
+    "wrapperClose": "</div>",
+    "cssFiles": [
+      "a38250de86c615bd.css",
+      "artifacts-ecosystem.css",
+      "cu-pages-8.css"
+    ],
+    "contentFile": "src/pages/artifacts-ssr/art-d3-year-in-review.html"
+  },
+  {
+    "slug": "art-d4-year-in-review-remix",
+    "route": "/brain/artifacts/decks/year-in-review/remix/",
+    "depth": 4,
+    "aliases": [],
+    "layout": "clickup",
+    "keepOwnChrome": false,
+    "title": "Remix Year in review | ClickUp Brain Artifacts Studio",
+    "description": "Customize and remix Year in review with your own ClickUp Lists, Docs, Sheets, and Brain² prompt.",
+    "wrapperOpen": "<div data-testid=\"default-layout\" data-content-source=\"next-static\" class=\"cu-dark-chrome cu-artifacts-eco-page\">",
+    "wrapperClose": "</div>",
+    "cssFiles": [
+      "a38250de86c615bd.css",
+      "artifacts-ecosystem.css",
+      "cu-pages-8.css"
+    ],
+    "contentFile": "src/pages/artifacts-ssr/art-d4-year-in-review-remix.html"
+  },
+  {
+    "slug": "art-d3-all-hands-deck",
+    "route": "/brain/artifacts/decks/all-hands-deck/",
+    "depth": 3,
+    "aliases": [],
+    "layout": "clickup",
+    "keepOwnChrome": false,
+    "title": "All-hands deck — ClickUp Brain Artifact",
+    "description": "The quarter's wins, one miss, and three bets for the all-hands",
+    "wrapperOpen": "<div data-testid=\"default-layout\" data-content-source=\"next-static\" class=\"cu-dark-chrome cu-artifacts-eco-page\">",
+    "wrapperClose": "</div>",
+    "cssFiles": [
+      "a38250de86c615bd.css",
+      "artifacts-ecosystem.css",
+      "cu-pages-8.css"
+    ],
+    "contentFile": "src/pages/artifacts-ssr/art-d3-all-hands-deck.html"
+  },
+  {
+    "slug": "art-d4-all-hands-deck-remix",
+    "route": "/brain/artifacts/decks/all-hands-deck/remix/",
+    "depth": 4,
+    "aliases": [],
+    "layout": "clickup",
+    "keepOwnChrome": false,
+    "title": "Remix All-hands deck | ClickUp Brain Artifacts Studio",
+    "description": "Customize and remix All-hands deck with your own ClickUp Lists, Docs, Sheets, and Brain² prompt.",
+    "wrapperOpen": "<div data-testid=\"default-layout\" data-content-source=\"next-static\" class=\"cu-dark-chrome cu-artifacts-eco-page\">",
+    "wrapperClose": "</div>",
+    "cssFiles": [
+      "a38250de86c615bd.css",
+      "artifacts-ecosystem.css",
+      "cu-pages-8.css"
+    ],
+    "contentFile": "src/pages/artifacts-ssr/art-d4-all-hands-deck-remix.html"
+  },
+  {
+    "slug": "art-d3-webinar-registration-page",
+    "route": "/brain/artifacts/web/webinar-registration-page/",
+    "depth": 3,
+    "aliases": [],
+    "layout": "clickup",
+    "keepOwnChrome": false,
+    "title": "Webinar registration page — ClickUp Brain Artifact",
+    "description": "An event sign-up page where visitors plan their day, then register",
+    "wrapperOpen": "<div data-testid=\"default-layout\" data-content-source=\"next-static\" class=\"cu-dark-chrome cu-artifacts-eco-page\">",
+    "wrapperClose": "</div>",
+    "cssFiles": [
+      "a38250de86c615bd.css",
+      "artifacts-ecosystem.css",
+      "cu-pages-8.css"
+    ],
+    "contentFile": "src/pages/artifacts-ssr/art-d3-webinar-registration-page.html"
+  },
+  {
+    "slug": "art-d4-webinar-registration-page-remix",
+    "route": "/brain/artifacts/web/webinar-registration-page/remix/",
+    "depth": 4,
+    "aliases": [],
+    "layout": "clickup",
+    "keepOwnChrome": false,
+    "title": "Remix Webinar registration page | ClickUp Brain Artifacts Studio",
+    "description": "Customize and remix Webinar registration page with your own ClickUp Lists, Docs, Sheets, and Brain² prompt.",
+    "wrapperOpen": "<div data-testid=\"default-layout\" data-content-source=\"next-static\" class=\"cu-dark-chrome cu-artifacts-eco-page\">",
+    "wrapperClose": "</div>",
+    "cssFiles": [
+      "a38250de86c615bd.css",
+      "artifacts-ecosystem.css",
+      "cu-pages-8.css"
+    ],
+    "contentFile": "src/pages/artifacts-ssr/art-d4-webinar-registration-page-remix.html"
+  },
+  {
+    "slug": "art-d3-remote-work-guide",
+    "route": "/brain/artifacts/web/remote-work-guide/",
+    "depth": 3,
+    "aliases": [],
+    "layout": "clickup",
+    "keepOwnChrome": false,
+    "title": "Remote work guide — ClickUp Brain Artifact",
+    "description": "A new-hire guide to remote work, with a time zone overlap finder",
+    "wrapperOpen": "<div data-testid=\"default-layout\" data-content-source=\"next-static\" class=\"cu-dark-chrome cu-artifacts-eco-page\">",
+    "wrapperClose": "</div>",
+    "cssFiles": [
+      "a38250de86c615bd.css",
+      "artifacts-ecosystem.css",
+      "cu-pages-8.css"
+    ],
+    "contentFile": "src/pages/artifacts-ssr/art-d3-remote-work-guide.html"
+  },
+  {
+    "slug": "art-d4-remote-work-guide-remix",
+    "route": "/brain/artifacts/web/remote-work-guide/remix/",
+    "depth": 4,
+    "aliases": [],
+    "layout": "clickup",
+    "keepOwnChrome": false,
+    "title": "Remix Remote work guide | ClickUp Brain Artifacts Studio",
+    "description": "Customize and remix Remote work guide with your own ClickUp Lists, Docs, Sheets, and Brain² prompt.",
+    "wrapperOpen": "<div data-testid=\"default-layout\" data-content-source=\"next-static\" class=\"cu-dark-chrome cu-artifacts-eco-page\">",
+    "wrapperClose": "</div>",
+    "cssFiles": [
+      "a38250de86c615bd.css",
+      "artifacts-ecosystem.css",
+      "cu-pages-8.css"
+    ],
+    "contentFile": "src/pages/artifacts-ssr/art-d4-remote-work-guide-remix.html"
+  }
+]

@@ -1,0 +1,17 @@
+const features = require('./features');
+const integrations = require('./integrations');
+const download = require('./download');
+const demo = require('./demo');
+const teams = require('./teams');
+const project_management = require('./project-management');
+const software = require('./software');
+const operations = require('./operations');
+const it_pmo = require('./it-pmo');
+const marketing = require('./marketing');
+const human_resources = require('./human-resources');
+const sales = require('./sales');
+const enterprise = require('./enterprise');
+const startup = require('./startup');
+const small_business = require('./small-business');
+const non_profit = require('./non-profit');
+module.exports = [features, integrations, download, demo, teams, project_management, software, operations, it_pmo, marketing, human_resources, sales, enterprise, startup, small_business, non_profit];
